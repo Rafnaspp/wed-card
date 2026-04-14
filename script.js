@@ -46,8 +46,8 @@ document.addEventListener("DOMContentLoaded", () => {
     revealElements.forEach(el => observer.observe(el));
 
     // Countdown Timer matching format of target
-    // Target Date: April 26, 2026
-    const countDownDate = new Date("Apr 26, 2026 00:00:00").getTime();
+    // Target Date: April 17, 2026, 10:00 AM
+    const countDownDate = new Date("Apr 17, 2026 10:00:00").getTime();
 
     const timer = setInterval(() => {
         const now = new Date().getTime();
